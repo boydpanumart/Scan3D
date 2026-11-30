@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 15 บังคับ edge-to-edge: ปิดไว้เพื่อไม่ให้ปุ่มไปทับแถบนำทาง -->
+    <style name="Theme.Scan3D" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">#00897B</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+    <style name="Theme.Scan3D.Fullscreen" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#26A69A</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>

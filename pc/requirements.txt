@@ -1,0 +1,7 @@
+numpy
+scipy
+trimesh
+shapely
+mapbox-earcut
+networkx
+fast-simplification
